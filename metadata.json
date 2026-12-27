@@ -1,0 +1,6 @@
+{
+  "name": "Fraction Calculator — Add, Subtract, Multiply & Divide Fractions",
+  "description": "Free online fraction calculator to add, subtract, multiply, divide, simplify, compare, and convert decimals to fractions with step-by-step solutions and visual fraction bars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

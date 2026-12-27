@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fractioncalculatorabid.vercel.app/sitemap.xml
