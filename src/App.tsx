@@ -21,8 +21,10 @@ function normalizePath(raw: string): string {
   return clean.replace(/\/+$/, '');
 }
 
-export default function App() {
-  const [path, setPath] = useState<string>(() => normalizePath(window.location.pathname));
+export default function App({ initialPath }: { initialPath?: string } = {}) {
+  const [path, setPath] = useState<string>(() =>
+    normalizePath(initialPath !== undefined ? initialPath : typeof window !== 'undefined' ? window.location.pathname : '/')
+  );
   const [calculatorMode, setCalculatorMode] = useState<CalculatorMode>('calculate');
   const [bannerVisible, setBannerVisible] = useState<boolean>(false);
 
